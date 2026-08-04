@@ -37,6 +37,19 @@ Measured on real footage (moderately dark scene, input brightness ~49/255):
 
 **Limitation found:** Below an input brightness of roughly 15/255, there is no recoverable signal — only amplified sensor noise. This is a sensor noise-floor limit, not a tuning problem. Real CCTV systems address this with IR illumination; software-only enhancement has a hard, measurable boundary.
 
+### Limitation, demonstrated
+
+Measured on a near-black test clip (input brightness 5.7/255 — below the ~15 threshold identified above):
+
+| Metric | Input | CLAHE + FastDVDnet denoise |
+|---|---|---|
+| Brightness | 5.7 | 65.5 |
+| Local contrast (16x16) | 1.67 | 10.29 |
+| Entropy | 3.81 | 6.85 |
+| Visible detail % | 4.8 | 98.4 |
+
+At face value these numbers look like a strong result. Visually, they aren't: the output is heavily dominated by amplified sensor noise (color speckle, no discriminable detail), even after temporal denoising. This is included deliberately — it shows the metrics alone can be misleading below the noise floor, and why visual verification alongside metrics was used throughout this project rather than optimizing for numbers in isolation.
+
 ## Project structure
 ## Usage
 
@@ -63,3 +76,4 @@ Python, OpenCV, PyTorch, trained on Google Colab (T4 GPU), inference on Apple Si
 Suprit Sagar Giri — First-year EEE, MSRIT Bangalore
 
 Built with Claude (Anthropic) as a technical collaborator — architecture decisions, debugging, and implementation worked out in dialogue, with direction, testing, and final calls mine throughout.
+
