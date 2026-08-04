@@ -1,0 +1,62 @@
+{
+    "timestamp_utc": "2026-08-03T18:26:00.705654+00:00",
+    "input_file": "/Users/supritsagargiri/Desktop/cctv_enhancer_claude work/input_videos/clip12.MOV",
+    "output_file": "/Users/supritsagargiri/Desktop/cctv_enhancer_claude work/input_videos/clip12.MOV",
+    "num_samples_requested": 20,
+    "num_samples_input": 20,
+    "num_samples_output": 20,
+    "no_reference_metrics": {
+        "input": {
+            "brightness": {
+                "mean": 47.576544524016214,
+                "std": 0.18551471526971763
+            },
+            "contrast": {
+                "mean": 14.845401670593764,
+                "std": 0.3435807352697747
+            },
+            "entropy": {
+                "mean": 5.861277330476809,
+                "std": 0.034052939691561736
+            },
+            "niqe_approx": {
+                "mean": 0.1876946888365511,
+                "std": 0.04469341122417644
+            },
+            "local_contrast": {
+                "mean": 1.10274414522727,
+                "std": 0.04198567711644421
+            },
+            "visible_detail_pct": {
+                "mean": 98.55773533950618,
+                "std": 0.11109465819992799
+            }
+        },
+        "output": {
+            "brightness": {
+                "mean": 47.576544524016214,
+                "std": 0.18551471526971763
+            },
+            "contrast": {
+                "mean": 14.845401670593764,
+                "std": 0.3435807352697747
+            },
+            "entropy": {
+                "mean": 5.861277330476809,
+                "std": 0.034052939691561736
+            },
+            "niqe_approx": {
+                "mean": 0.1876946888365511,
+                "std": 0.04469341122417644
+            },
+            "local_contrast": {
+                "mean": 1.10274414522727,
+                "std": 0.04198567711644421
+            },
+            "visible_detail_pct": {
+                "mean": 98.55773533950618,
+                "std": 0.11109465819992799
+            }
+        }
+    }
+}

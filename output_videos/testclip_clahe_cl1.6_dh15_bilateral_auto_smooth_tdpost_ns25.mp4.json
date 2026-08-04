@@ -1,0 +1,38 @@
+{
+    "timestamp_utc": "2026-08-04T09:11:05.392091+00:00",
+    "method": "clahe",
+    "parameters": {
+        "tier": "near-black (<15)",
+        "measured_brightness": 5.713937041859568,
+        "gamma": 0.3051944410791173,
+        "clip_limit": 1.6,
+        "tile_grid_size": 16,
+        "denoise_h": 15,
+        "denoise_mode": "bilateral",
+        "fastdvdnet_weights_file": "/Users/supritsagargiri/Desktop/cctv_enhancer_claude work/models/fastdvdnet_clipped_noise.pth",
+        "fastdvdnet_weights_sha256": "8118974ac7defaa5037f73caf87e0cb53efcfa49ae77d55c05ab187f59e55949",
+        "fastdvdnet_device": "mps",
+        "noise_sigma": 25.0,
+        "temporal_denoise": "post",
+        "rotation_angle": 180,
+        "manual_rotation_applied": false,
+        "source_fps": 24.014125956444968,
+        "output_fps": 24.014125956444968,
+        "max_fps": 30.0,
+        "frame_drop_keep_every_n": 1,
+        "preview_limit": null,
+        "temporal_smoothing_enabled": true,
+        "elapsed_seconds": 176.5827009677887,
+        "frames_written": 134
+    },
+    "input_file": "/Users/supritsagargiri/Desktop/cctv_enhancer_claude work/input_videos/testclip.MOV",
+    "input_sha256": "34615b125fa4190857d4ddccf2360a122413193511473ff52fcd8ce6333f6c0a",
+    "output_file": "/Users/supritsagargiri/Desktop/cctv_enhancer_claude work/output_videos/testclip_clahe_cl1.6_dh15_bilateral_auto_smooth_tdpost_ns25.mp4",
+    "output_sha256": "5fb2f54166c8f49a99e092c93ed0acf0eb620c4a6c0751682dc7b070bacc6434",
+    "library_versions": {
+        "python": "3.14.3",
+        "opencv": "5.0.0",
+        "numpy": "2.5.1",
+        "torch": "2.13.0"
+    }
+}
